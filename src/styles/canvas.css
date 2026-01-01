@@ -1,0 +1,11 @@
+.canvas {
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.canvas-content {
+  max-width: 1400px;
+  width: 100%;
+}

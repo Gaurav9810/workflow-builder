@@ -1,0 +1,105 @@
+.add-node-menu {
+  background: #ffdec7;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 15px;
+  border: 2px solid #efa3a0;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menu-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #493129;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.menu-btn {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border: 2px solid #efa3a0;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.3s ease;
+  text-align: left;
+  color: #493129;
+}
+
+.menu-btn:last-child {
+  margin-bottom: 0;
+}
+
+.menu-btn:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(73, 49, 41, 0.2);
+}
+
+.menu-btn.action-btn {
+  border-color: #efa3a0;
+}
+
+.menu-btn.action-btn:hover {
+  background: linear-gradient(135deg, #efa3a0 0%, #8b597b 100%);
+  color: white;
+  border-color: transparent;
+}
+
+.menu-btn.branch-btn {
+  border-color: #8b597b;
+}
+
+.menu-btn.branch-btn:hover {
+  background: linear-gradient(135deg, #493129 0%, #8b597b 100%);
+  color: white;
+  border-color: transparent;
+}
+
+.menu-btn.end-btn {
+  border-color: #8b597b;
+}
+
+.menu-btn.end-btn:hover {
+  background: linear-gradient(135deg, #8b597b 0%, #efa3a0 100%);
+  color: white;
+  border-color: transparent;
+}
+
+.menu-icon {
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.menu-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-text strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.menu-text small {
+  font-size: 12px;
+  opacity: 0.8;
+}
